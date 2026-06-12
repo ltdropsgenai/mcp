@@ -1,0 +1,16 @@
+{
+  // Cloudflare Workers config — https://developers.cloudflare.com/workers/wrangler/configuration/
+  "name": "elevenlabs-mcp-server",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-05-01",
+  "kv_namespaces": [
+    {
+      "binding": "AUDIO",
+      // Replace with the id printed by: npx wrangler kv namespace create AUDIO
+      "id": "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
+    }
+  ]
+  // Secrets (set via CLI, never committed):
+  //   npx wrangler secret put ELEVENLABS_API_KEY
+  //   npx wrangler secret put MCP_TOKEN
+}
